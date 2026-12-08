@@ -14,7 +14,7 @@ LoggingT IO, *>: stack overflow
 ReaderT () (LoggingT IO), >>: stack overflow
 ```
 
-With `*>`, `<*` and `liftA2` defined for `LoggingT` ([codedownio/monad-logger@logging-t-applicative-tail](https://github.com/codedownio/monad-logger/tree/logging-t-applicative-tail)):
+With `*>`, `<*` and `liftA2` defined for `LoggingT` ([codedownio/monad-logger@logging-t-applicative](https://github.com/codedownio/monad-logger/tree/logging-t-applicative)):
 
 ```
 $ nix run .#patched

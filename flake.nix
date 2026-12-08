@@ -20,8 +20,8 @@
           monad-logger = pkgs.haskell.lib.dontCheck (self.callCabal2nix "monad-logger" (pkgs.fetchFromGitHub {
             owner = "codedownio";
             repo = "monad-logger";
-            rev = "624af76b6e7ae0b6558f5d0667c1da6696996ea2";
-            hash = "sha256-dhBJehgG3ydgBw6Vm6o0Q4P+aShxJgk1r18R6CmOak0=";
+            rev = "a0ecc68003783854593deb1b591ac363f85a52ea";
+            hash = "sha256-gJ0bhxuERET9Up/IFqUCLO5r8ekFQwBKTGEcbDhqPfk=";
           }) {});
         };
       };
